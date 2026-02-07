@@ -21,6 +21,8 @@ services:
       - ./docker/php-fpm/php-fpm.conf:/etc/php/8.4/fpm/pool.d/z-overrides.conf
       - ./docker/php-fpm/log:/var/log/php-fpm
       - .:/var/www/money_watcher/site
+    ports:
+      - "51031:51031"
     depends_on:
       - postgres
 
